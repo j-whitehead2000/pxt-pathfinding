@@ -1,5 +1,5 @@
 {
-    "name": "Untitled",
+    "name": "spritePathFinding",
     "description": "",
     "dependencies": {
         "device": "*"
