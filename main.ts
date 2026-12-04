@@ -1,7 +1,7 @@
 namespace spritePathfinding {
 
     //% block="sprite $enemy pathfind $target speed $speed"
-    export function spritePathfinder(
+    export function spritePathfind(
         enemy: Sprite,
         target: Sprite,
         speed: number
