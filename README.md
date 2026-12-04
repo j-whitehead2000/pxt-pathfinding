@@ -1,26 +1,27 @@
- 
+# Sprite Pathfinding
 
+A MakeCode Arcade extension that adds a block for making a sprite pathfind toward another sprite through a tilemap.
 
-> Open this page at [https://j-whitehead2000.github.io/pxt-pathfinding/](https://j-whitehead2000.github.io/pxt-pathfinding/)
+## Use as an extension
 
-## Use as Extension
+Open [MakeCode Arcade](https://arcade.makecode.com/), create a new project, open **Extensions** from the gearwheel menu, and search for:
 
-This repository can be added as an **extension** in MakeCode.
+https://github.com/j-whitehead2000/spritePathfindingExtension
 
-* open [https://arcade.makecode.com/](https://arcade.makecode.com/)
-* click on **New Project**
-* click on **Extensions** under the gearwheel menu
-* search for **https://github.com/j-whitehead2000/pxt-pathfinding** and import
+## Development
 
-## Edit this project
+Open the project in MakeCode Arcade:
 
-To edit this repository in MakeCode.
+1. Select **Import**.
+2. Choose **Import URL**.
+3. Paste `https://github.com/j-whitehead2000/spritePathfindingExtension`.
 
-* open [https://arcade.makecode.com/](https://arcade.makecode.com/)
-* click on **Import** then click on **Import URL**
-* paste **https://github.com/j-whitehead2000/pxt-pathfinding** and click import
+## Source and attribution
 
-#### Metadata (used for search, rendering)
+This project is based on [jwunderl/arcade-tilemap-a-star](https://github.com/jwunderl/arcade-tilemap-a-star), v0.4.0, by Joey Wunderlich.
 
-* for PXT/arcade
-<script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
+The upstream project is MIT-licensed; copyright and license details are preserved in [NOTICE.md](NOTICE.md).
+
+## License
+
+This repository's original work is licensed under the MIT License. See [LICENSE](LICENSE).
